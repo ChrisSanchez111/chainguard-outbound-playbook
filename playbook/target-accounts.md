@@ -2,13 +2,13 @@
 
 One persona: Head of Product Security / Director of Security Engineering at a software company selling into the federal government. This is the person who owns FedRAMP continuous monitoring, and every open CVE in their containers becomes their problem.
 
-One geography: US East. Chainguard seems to split its enterprise BDR roles by region, and I'm based in New Jersey, so every account here is headquartered on the East Coast.
+One geography: US East. Enterprise BDR roles in this space are usually split by region, and I'm based in New Jersey, so every account here is headquartered on the East Coast.
 
 One trigger: FedRAMP. Every account here is FedRAMP authorized or working toward it, and FedRAMP's 2026 Consolidated Rules give all of them the same deadline. Providers have to adopt the new Vulnerability Detection & Response and Vulnerability Evaluation & Reporting rules by December 7, 2026, ahead of wider Consolidated Rules adoption on January 1, 2027. Vulnerability management just got a date on the calendar.
 
 How the list was filtered
 - East Coast headquarters only.
-- Excluded Chainguard's public customers, including Nasdaq, Appian, Booz Allen, Shift5, Second Front, Elastic, Snowflake, Anduril, Cloudera, Forescout and GitLab.
+- Excluded the vendor's public customers.
 - Excluded companies that reach FedRAMP through a partner that already handles hardened images (for example, SaaS deployed on Second Front's Game Warden).
 
 Titles are what I'd search for in LinkedIn Sales Navigator. No individuals are named on purpose.
@@ -39,7 +39,7 @@ Scores come from [`tools/signal_scorer.py`](../tools/signal_scorer.py) run on [`
 ### Knox Systems
 - Trigger: $25M Series A (March 2026), then a new Arlington, Virginia headquarters (July 2026) housing its security and risk operations centers. Knox runs a FedRAMP managed cloud that gets SaaS companies authorized, and it says it does it in 90 days. Recent examples include Tractian, Fieldguide and Craft.
 - Pain: Every SaaS company Knox hosts brings its own containers, and every CVE in those containers lands in Knox's continuous monitoring. Knox publishes its own hardened images today, which means its team carries that maintenance.
-- Use case: Chainguard's catalog as the base layer for every hosted tenant, with FIPS-validated variants for High workloads. One deal covers many companies' workloads.
+- Use case: The vendor's catalog as the base layer for every hosted tenant, with FIPS-validated variants for High workloads. One deal covers many companies' workloads.
 - Titles: VP Security Operations · Head of Platform Engineering · CISO · Champion: DevSecOps lead
 - Opening line: "Every SaaS company you bring onto Knox brings its own containers. Who owns patching those images today, you or them?"
 
@@ -67,7 +67,7 @@ Scores come from [`tools/signal_scorer.py`](../tools/signal_scorer.py) run on [`
 ### Rapid7
 - Trigger: InsightGovCloud received FedRAMP Moderate authorization in July 2025.
 - Pain: A security vendor's own government cloud gets scanned like everyone else's. Findings in its own containers are both a compliance task and a credibility issue.
-- Use case: Chainguard's catalog as the base for InsightGovCloud services.
+- Use case: The vendor's catalog as the base for InsightGovCloud services.
 - Titles: Head of Product Security · Director of Cloud Engineering, Public Sector
 - Opening line: "Your customers use your scanner on their containers. What does InsightGovCloud's own scan look like before each monthly report?"
 
@@ -123,4 +123,4 @@ Scores come from [`tools/signal_scorer.py`](../tools/signal_scorer.py) run on [`
 - Boomi: [Business Wire](https://www.businesswire.com/news/home/20220829005191/en/Boomis-Industry-Leading-Platform-Expands-Existing-FedRAMP-Authorization-to-Include-Workflow-Automation-Service)
 - SAP NS2: [Wikipedia](https://en.wikipedia.org/wiki/SAP_NS2)
 - Modern Data Company on Game Warden (excluded): [IT Brief](https://itbrief.news/story/the-modern-data-company-wins-fedramp-high-approval)
-- Chainguard customers: [chainguard.dev/customers](https://www.chainguard.dev/customers), [Containers page](https://www.chainguard.dev/containers)
+- Vendor customer list: [vendor link]

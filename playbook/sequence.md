@@ -4,9 +4,9 @@ Persona: Head of Product Security / Director of Security Engineering at a FedRAM
 
 Pain: Every container image in the FedRAMP boundary gets scanned monthly. Each high CVE needs a fix within 30 days or a POA&M entry, and most of those findings come from base images the team didn't write. Engineers spend their time patching other people's code instead of shipping product.
 
-Use case: Swap base images for Chainguard's hardened, minimal images. They ship with 97.6% fewer CVEs than open source equivalents, FIPS-validated variants, STIG hardening, and a contractual CVE SLA of 7 days for critical and 14 days for high.
+Use case: Swap base images for the vendor's hardened, minimal images. They ship with [X]% fewer CVEs than open source equivalents, FIPS-validated variants, STIG hardening, and a contractual CVE SLA of 7 days for critical and 14 days for high.
 
-Value prop: Clean scans and fewer POA&Ms without pulling engineers off product work. Chainguard's SLA is tighter than FedRAMP's own 30/90/180-day remediation windows.
+Value prop: Clean scans and fewer POA&Ms without pulling engineers off product work. The vendor's SLA is tighter than FedRAMP's own 30/90/180-day remediation windows.
 
 CTA: 20 minutes to look at where their monthly findings come from, or start with five free images on their own pipeline.
 
@@ -30,7 +30,7 @@ Subject: {company}'s December 7 FedRAMP deadline
 >
 > FedRAMP's new vulnerability rules take effect December 7, and {trigger}. For most teams, the biggest share of monthly findings isn't their own code. It's the base images underneath it.
 >
-> Chainguard replaces those base images with hardened, minimal ones: 97.6% fewer CVEs than the open source versions, FIPS-validated variants, and a contractual SLA of 7 days on criticals and 14 on highs, against FedRAMP's 30-day window for highs.
+> [Vendor] replaces those base images with hardened, minimal ones: [X]% fewer CVEs than the open source versions, FIPS-validated variants, and a contractual SLA of 7 days on criticals and 14 on highs, against FedRAMP's 30-day window for highs.
 >
 > Worth 20 minutes to look at where {company}'s monthly findings come from?
 >
@@ -42,7 +42,7 @@ Subject: {company}'s December 7 FedRAMP deadline
 
 Opener (permission-based)
 
-> "Hi {first_name}, Chris Sanchez with Chainguard. This is a cold call. Can I take 30 seconds, and you tell me if it's worth more?"
+> "Hi {first_name}, Chris Sanchez with [Vendor]. This is a cold call. Can I take 30 seconds, and you tell me if it's worth more?"
 
 Reason for calling
 
@@ -60,11 +60,11 @@ Listen for one of three answers, then ask the follow-up
 
 Ask
 
-> "Fair to grab 20 minutes to compare your last scan against the same images on Chainguard? How's Tuesday or Wednesday?"
+> "Fair to grab 20 minutes to compare your last scan against the same images on hardened images? How's Tuesday or Wednesday?"
 
 Voicemail drop (~20 seconds)
 
-> "Hi {first_name}, Chris Sanchez with Chainguard. Saw {trigger}. I'm calling because FedRAMP's new vulnerability rules take effect December 7, and most of the findings teams fight each month come from base images, not their own code. We take those off the table. I'll send a short note. Again, Chris Sanchez, {phone}."
+> "Hi {first_name}, Chris Sanchez with [Vendor]. Saw {trigger}. I'm calling because FedRAMP's new vulnerability rules take effect December 7, and most of the findings teams fight each month come from base images, not their own code. We take those off the table. I'll send a short note. Again, Chris Sanchez, {phone}."
 
 ---
 
@@ -78,13 +78,13 @@ Connection note (under 300 characters)
 
 ## Touch 4 · Email 2: value (Day 7)
 
-The point of this touch is to give before asking again, and to get them onto Chainguard's site. The asset is Chainguard's FedRAMP page. It lays out FedRAMP's remediation windows next to Chainguard's SLA, which is exactly the comparison this persona cares about. It's ungated, so there's no form between them and the content.
+The point of this touch is to give before asking again, and to get them onto the vendor's site. The asset is the vendor's FedRAMP page. It lays out FedRAMP's remediation windows next to the vendor's SLA, which is exactly the comparison this persona cares about. It's ungated, so there's no form between them and the content.
 
 Subject: FedRAMP remediation windows vs. a 7-day SLA
 
 > Hi {first_name},
 >
-> No ask in this one. Chainguard put FedRAMP's remediation timelines (30 days for high, 90 for medium, 180 for low) next to what hardened base images change, including FIPS-validated containers, STIG hardening and how POA&M volume drops.
+> No ask in this one. We put FedRAMP's remediation timelines (30 days for high, 90 for medium, 180 for low) next to what hardened base images change, including FIPS-validated containers, STIG hardening and how POA&M volume drops.
 >
 > {guide_link}
 >
@@ -92,9 +92,9 @@ Subject: FedRAMP remediation windows vs. a 7-day SLA
 >
 > Chris
 
-Guide link: [Chainguard for FedRAMP](https://www.chainguard.dev/solutions/fedramp)
+Guide link: [vendor FedRAMP page]
 
-Swap the asset by account: for a FedRAMP High or IL5 account, use the [Forescout case study](https://www.chainguard.dev/customers/forescout-trusts-chainguard-to-accelerate-fedramp-high-compliance-without-slowing-down-engineering); for a team weighing free alternatives, use [Chainguard vs. Docker Hardened Images](https://www.chainguard.dev/compare/chainguard-vs-docker).
+Swap the asset by account: for a FedRAMP High or IL5 account, use a FedRAMP High customer case study; for a team weighing free alternatives, use the vendor's comparison against Docker Hardened Images.
 
 ---
 
@@ -112,7 +112,7 @@ Subject: closing the loop on {company}
 >
 > Happy to walk through how other FedRAMP providers answered those. 20 minutes, your calendar: {calendar_link}
 >
-> Or, if your engineers would rather test it hands on, Chainguard's free tier gives you five images to run through your own scanner.
+> Or, if your engineers would rather test it hands on, our free tier gives you five images to run through your own scanner.
 >
 > If the timing's off, reply "later" and I'll check back in Q1.
 >

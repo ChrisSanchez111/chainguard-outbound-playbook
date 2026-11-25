@@ -44,7 +44,7 @@
 <body>
 <main>
   <h1>What are base image CVEs costing you?</h1>
-  <p class="sub">Two quick models for the conversations Chainguard is built for: engineer time spent patching base images, and FedRAMP continuous monitoring. Every input is editable.</p>
+  <p class="sub">Two quick models for the conversations a hardened-image vendor is built for: engineer time spent patching base images, and FedRAMP continuous monitoring. Every input is editable.</p>
 
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" aria-selected="true" data-tab="toil">Patching time</button>
@@ -57,14 +57,14 @@
       <div><label for="t_cves">New CVEs per image per month (from base layers)</label><input id="t_cves" type="number" min="0" step="0.5" value="3"></div>
       <div><label for="t_hours">Engineer hours to triage and fix each CVE</label><input id="t_hours" type="number" min="0" step="0.25" value="1"></div>
       <div><label for="t_rate">Loaded engineer cost per hour ($)</label><input id="t_rate" type="number" min="0" value="95"></div>
-      <div><label for="t_cut">CVE reduction with hardened images (%)</label><input id="t_cut" type="number" min="0" max="100" step="0.1" value="97.6"></div>
+      <div><label for="t_cut">CVE reduction with hardened images (%)</label><input id="t_cut" type="number" min="0" max="100" step="0.1" value="95"></div>
     </div>
     <div class="results">
       <div class="stat warn"><div class="k">Patching cost / year</div><div class="v" id="t_cost">-</div></div>
       <div class="stat good"><div class="k">Cost avoided / year</div><div class="v" id="t_save">-</div></div>
       <div class="stat"><div class="k">Engineer hours freed / year</div><div class="v" id="t_freed">-</div></div>
     </div>
-    <p class="note">The 97.6% default is Chainguard's published average reduction versus open source equivalents. Treat savings as an upper bound and replace every default with your own scan data.</p>
+    <p class="note">The default reduction is an example of a vendor's published average versus open source equivalents. Treat savings as an upper bound and replace every default with your own scan data.</p>
   </section>
 
   <section class="card" id="fedramp" hidden>
@@ -74,17 +74,17 @@
       <div><label for="f_late">Share not fixed within 30 days (%)</label><input id="f_late" type="number" min="0" max="100" value="30"></div>
       <div><label for="f_poam">Hours to write and track each POA&amp;M entry</label><input id="f_poam" type="number" min="0" step="0.5" value="3"></div>
       <div><label for="f_rate">Loaded cost per hour ($)</label><input id="f_rate" type="number" min="0" value="95"></div>
-      <div><label for="f_cut">Finding reduction with hardened images (%)</label><input id="f_cut" type="number" min="0" max="100" step="0.1" value="97.6"></div>
+      <div><label for="f_cut">Finding reduction with hardened images (%)</label><input id="f_cut" type="number" min="0" max="100" step="0.1" value="95"></div>
     </div>
     <div class="results">
       <div class="stat warn"><div class="k">POA&amp;M entries / year</div><div class="v" id="f_count">-</div></div>
       <div class="stat warn"><div class="k">POA&amp;M cost / year</div><div class="v" id="f_cost">-</div></div>
       <div class="stat good"><div class="k">Entries avoided / year</div><div class="v" id="f_save">-</div></div>
     </div>
-    <p class="note">FedRAMP expects high findings fixed within 30 days; anything past that needs a POA&amp;M entry. Inputs are illustrative assumptions, not Chainguard or FedRAMP benchmarks.</p>
+    <p class="note">FedRAMP expects high findings fixed within 30 days; anything past that needs a POA&amp;M entry. Inputs are illustrative assumptions, not vendor or FedRAMP benchmarks.</p>
   </section>
 
-  <footer>Built by Chris Sanchez as part of a <a href="https://github.com/ChrisSanchez111/chainguard-outbound-playbook">Chainguard outbound playbook</a>. Not an official Chainguard tool; assumptions are illustrative.</footer>
+  <footer>Built by Chris Sanchez as part of an outbound playbook template. Not an official vendor tool; assumptions are illustrative.</footer>
 </main>
 <script>
   const $ = id => document.getElementById(id);

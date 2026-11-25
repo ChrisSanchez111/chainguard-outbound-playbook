@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Chainguard signal scorer.
+Hardened-image signal scorer.
 
 Ranks FedRAMP-bound accounts by buying signals and prints a call sheet.
 Standard library only.
@@ -103,7 +103,7 @@ def write_markdown(sheet, path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Score accounts on Chainguard buying signals.")
+    parser = argparse.ArgumentParser(description="Score accounts on hardened-image buying signals.")
     parser.add_argument("csv_path", help="Input account CSV (see data/target_accounts.csv)")
     parser.add_argument("--out", help="Optional path to write the call sheet CSV")
     parser.add_argument("--md", help="Optional path to write the call sheet as a Markdown page")
